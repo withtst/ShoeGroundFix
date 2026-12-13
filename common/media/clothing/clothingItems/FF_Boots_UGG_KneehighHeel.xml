@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <clothingItem>
-	<m_MaleModel>Static\Clothes\Boots_Heel\BootsRE_KneeHighHeel_M</m_MaleModel>
-	<m_FemaleModel>Static\Clothes\Boots_Heel\BootsRE_KneeHighHeel_F</m_FemaleModel>
+	<m_MaleModel>Static\Clothes\ShoeGroundFixLift\BootsRE_KneeHighHeel_M_SGFix</m_MaleModel>
+	<m_FemaleModel>Static\Clothes\ShoeGroundFixLift\BootsRE_KneeHighHeel_F_SGFix</m_FemaleModel>
 	<m_GUID>a218ac71-9c22-4489-b2fc-ff686f99c9b2</m_GUID>
 	<m_Static>true</m_Static>
 	<m_AllowRandomTint>false</m_AllowRandomTint>
@@ -20,5 +20,4 @@
 	<textureChoices>clothes\Shoes\Boots\Boots_Ugg_Kneehigh_6</textureChoices>
 	<textureChoices>clothes\Shoes\Boots\Boots_Ugg_Kneehigh_7</textureChoices>
 
-	<m_Shader>shoeLift</m_Shader>
 </clothingItem>

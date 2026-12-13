@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <clothingItem>
-	<m_MaleModel>Static\Clothes\Boots_FS3_Remake\FSV_BootsNew_Longest</m_MaleModel>
-	<m_FemaleModel>Static\Clothes\Boots_FS3_Remake\FSV_BootsNew_Longest</m_FemaleModel>
+	<m_MaleModel>Static\Clothes\ShoeGroundFixLift\FSV_BootsNew_Longest_SGFix</m_MaleModel>
+	<m_FemaleModel>Static\Clothes\ShoeGroundFixLift\FSV_BootsNew_Longest_SGFix</m_FemaleModel>
 	<m_GUID>b24d2aba-d06c-4170-85e9-efb96cd9b1e9</m_GUID>
 	<m_Static>true</m_Static>
 	<m_AllowRandomTint>false</m_AllowRandomTint>
@@ -16,5 +16,4 @@
 	<textureChoices>clothes\Shoes\Boots_Heels\Boots_LeatherRed_1X</textureChoices>		
 	<textureChoices>clothes\Shoes\Boots_Heels\Boots_LeatherBrown_1X</textureChoices>
 	
-	<m_Shader>shoeLift</m_Shader>
 </clothingItem>

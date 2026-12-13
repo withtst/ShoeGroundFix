@@ -1,9 +1,9 @@
 name=Shoe Ground Fix (Frockin footwear, 30/40 mm)
 id=ShoeGroundFix
-description=Raises 16 Frockin footwear types: 15 by 30 mm and KIU_THBoots by 40 mm. Uses shader and clothing XML overrides.
+description=Raises 16 Frockin footwear types: 15 by 30 mm and KIU_THBoots by 40 mm. Bakes the lift into the footwear meshes, so it also works in OldPoint/Viewpoint overhead view.
 author=myPZmods
 versionMin=42.21
 versionMax=42.99
-modversion=2.2.1
+modversion=2.3.0
 loadModAfter=GanydeBielovzki's Frockin Splendor! Vol.3,GanydeBielovzki's Frockin Splendor! Vol.5
 zomboidversion=42
